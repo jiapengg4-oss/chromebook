@@ -1,1 +1,72 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Chromebook Repair Payment</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      width: 350px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .demo-banner {
+      background: #ffcc00;
+      color: #333;
+      padding: 8px;
+      text-align: center;
+      font-weight: bold;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+    h2 {
+      margin-top: 0;
+    }
+    .info {
+      margin: 10px 0;
+    }
+    .total {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background: #4285f4;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #3367d6;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="demo-banner">⚠️ DEMO PAGE – NOT A REAL PAYMENT ⚠️</div>
+    <h2>Chromebook Repair Invoice</h2>
+    <div class="info"><strong>Device:</strong> Chromebook 11</div>
+    <div class="info"><strong>Issue:</strong> Cracked Screen</div>
+    <div class="info"><strong>Repair Cost:</strong> $85.00</div>
+    <div class="info"><strong>Service Fee:</strong> $15.00</div>
+    <div class="total">Total: $100.00</div>
+    <button onclick="alert('This is a demo. No payment will be processed.')">
+      Pay Now
+    </button>
+  </div>
+</body>
+</html>
